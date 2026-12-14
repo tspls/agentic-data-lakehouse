@@ -1,0 +1,7 @@
+FAKTURA
+Utställare: Vårt Bolag AB
+Kund: acme nordic ab
+Fakturanr: INV-2026-88
+Datum: 15 november 2026
+Specifikation: Konsulttimmar AI-arkitektur
+Att betala: 25 000 SEK (varav moms 25%: 5 000 SEK)
